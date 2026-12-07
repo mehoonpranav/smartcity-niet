@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>City Services | Smart City</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js"></script>
+</head>
+<body onload="showDate()">
+  <header>
+    <h1>Smart City Information Portal</h1>
+    <p>Greater Noida | City information in one place</p>
+  </header>
+  <ul id="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About City</a></li>
+      <li><a class="active" href="services.html" aria-current="page">Services</a></li>
+      <li><a href="transport.html">Transport</a></li>
+      <li><a href="events.html">Events</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="emergency.html">Emergency Contacts</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+  </ul>
+  <main>
+  <h2>City Services</h2>
+  <div class="box">
+    <h2>Public Services</h2>
+    <table>
+      <tr><th>Service</th><th>Purpose</th><th>Information</th></tr>
+      <tr><td>Health</td><td>Hospitals and medical facilities</td><td><a href="https://gbnagar.nic.in/public-utility-category/hospitals/" onclick="return confirmLeave()">Hospital directory</a></td></tr>
+      <tr><td>Water supply</td><td>Water services</td><td><a href="https://gbnagar.nic.in/public-utility/greater-noida-industrial-development-authority/" onclick="return confirmLeave()">City authority</a></td></tr>
+      <tr><td>Electricity</td><td>Electricity services</td><td><a href="https://gbnagar.nic.in/" onclick="return confirmLeave()">District portal</a></td></tr>
+      <tr><td>Waste management</td><td>Cleanliness and sanitation</td><td><a href="https://gbnagar.nic.in/public-utility/greater-noida-industrial-development-authority/" onclick="return confirmLeave()">City authority</a></td></tr>
+    </table>
+  </div>
+  <div class="box">
+    <h2>Citizen Services</h2>
+    <table>
+      <tr><th>Service</th><th>Purpose</th></tr>
+      <tr><td>RTI</td><td>Public information</td></tr>
+      <tr><td>Complaints</td><td>Report problems</td></tr>
+      <tr><td>Feedback</td><td>Share suggestions</td></tr>
+    </table><p>For official services, visit the <a href="https://gbnagar.nic.in/" onclick="return confirmLeave()">district website</a>.</p>
+  </div>
+
+  <p><a href="#" onclick="scrollToTop(); return false;">Back to top</a></p>
+  </main>
+  <p class="footer">Group 10 | Web Designing | Student Project (Not an official city website)</p>
+</body>
+</html>

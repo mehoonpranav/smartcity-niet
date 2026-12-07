@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Smart City</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js"></script>
+</head>
+<body onload="showDate()">
+  <header>
+    <h1>Smart City Information Portal</h1>
+    <p>Greater Noida | City information in one place</p>
+  </header>
+  <ul id="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About City</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="transport.html">Transport</a></li>
+      <li><a href="events.html">Events</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="emergency.html">Emergency Contacts</a></li>
+      <li><a class="active" href="contact.html" aria-current="page">Contact Us</a></li>
+  </ul>
+  <main>
+  <h2>Contact Us</h2>
+  <div class="box">
+    <h2>Enquiry Form</h2>
+    <p>Demo form only. Information is not sent or saved.</p>
+    <form name="enquiry" onsubmit="return validateForm()">
+      <label>Name: <input type="text" name="fullname"></label><br><br>
+      <label>Email: <input type="text" name="email"></label><br><br>
+      <label>Phone Number: <input type="text" name="phone" inputmode="numeric" maxlength="10"></label><br><br>
+      <label>Category:
+        <select name="category">
+          <option>Transport</option>
+          <option>Health</option>
+          <option>Other</option>
+        </select>
+      </label><br><br>
+      <label>Message:<br><textarea name="message" rows="4" cols="30"></textarea></label><br><br>
+      <input type="submit" value="Submit">
+    </form>
+  </div>
+  <div class="box">
+    <h2>Project Details</h2>
+    <p>Smart City Information Portal | Group 10</p><p>B.Tech CSE-AIML | Web Designing (DCSE0152)</p>
+  </div>
+
+  <p><a href="#" onclick="scrollToTop(); return false;">Back to top</a></p>
+  </main>
+  <p class="footer">Group 10 | Web Designing | Student Project (Not an official city website)</p>
+</body>
+</html>

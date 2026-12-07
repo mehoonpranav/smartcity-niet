@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>City Transport Information | Smart City</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js"></script>
+</head>
+<body onload="showDate()">
+  <header>
+    <h1>Smart City Information Portal</h1>
+    <p>Greater Noida | City information in one place</p>
+  </header>
+  <ul id="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About City</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a class="active" href="transport.html" aria-current="page">Transport</a></li>
+      <li><a href="events.html">Events</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="emergency.html">Emergency Contacts</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+  </ul>
+  <main>
+  <h2>City Transport Information</h2>
+  <div class="box">
+    <h2>Available Transport Services</h2>
+    <ul><li>City bus</li><li>Metro (Aqua Line)</li><li>Auto-rickshaw</li><li>Taxi</li></ul>
+  </div>
+  <div class="box">
+    <h2>Bus and Metro Timings</h2>
+    <table>
+      <tr><th>Transport</th><th>Example Route</th><th>Example Timing</th></tr>
+      <tr><td>Bus</td><td>City Mainpoint</td><td>6 AM - 6 PM</td></tr>
+      <tr><td>Metro</td><td>Central Station</td><td>6 AM - 11 PM</td></tr>
+    </table><p><strong>Note:</strong> These are sample timings from the project report, not actual schedules.</p><p>Check current metro timings on the <a href="https://www.nmrcnoida.com/" onclick="return confirmLeave()">official metro website</a>.</p>
+  </div>
+
+  <p><a href="#" onclick="scrollToTop(); return false;">Back to top</a></p>
+  </main>
+  <p class="footer">Group 10 | Web Designing | Student Project (Not an official city website)</p>
+</body>
+</html>

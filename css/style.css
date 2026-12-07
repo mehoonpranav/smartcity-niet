@@ -1,0 +1,87 @@
+/* Basic styling for the Smart City Portal */
+body {
+  background-color: #eaf4fa;
+  font-family: Arial, sans-serif;
+  color: #263746;
+  margin: 0;
+  line-height: 1.6;
+}
+header {
+  background-color: #17476b;
+  color: white;
+  text-align: center;
+  padding: 22px 12px;
+}
+h1 { margin: 0; font-size: 30px; }
+header p { margin: 4px 0 0; color: #d9eaf5; }
+h2 { color: #226b53; line-height: 1.3; }
+#menu {
+  background-color: #10344e;
+  text-align: center;
+  margin: 0;
+  padding: 8px;
+}
+#menu li { display: inline-block; }
+#menu a {
+  display: inline-block;
+  color: white;
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+}
+#menu a:hover, #menu .active { background-color: #397b8b; }
+main { max-width: 1000px; margin: 24px auto; padding: 0 16px; }
+a { color: #17618b; }
+.box, .welcome {
+  background-color: white;
+  border: 1px solid #cbdde6;
+  border-radius: 8px;
+  padding: 18px;
+  margin: 14px 0;
+}
+.box h2, .welcome h2 { margin-top: 0; }
+.box p:last-child { margin-bottom: 0; }
+.welcome { background-color: #dbeef2; overflow: hidden; padding: 24px; }
+.welcome img { float: right; width: 38%; margin: 0 0 12px 20px; }
+.button, input[type="submit"] {
+  display: inline-block;
+  background-color: #226b53;
+  color: white;
+  border: 0;
+  border-radius: 5px;
+  padding: 10px 16px;
+  text-decoration: none;
+  cursor: pointer;
+  font-size: 15px;
+}
+.button:hover, input[type="submit"]:hover { background-color: #174d3b; }
+.home-boxes { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.home-boxes .box { margin: 0; border-top: 3px solid #397b8b; }
+.date { color: #526c7b; font-size: 14px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { border: 1px solid #c3d4de; padding: 9px; text-align: left; }
+th { background-color: #dbeef2; }
+tr:nth-child(even) { background-color: #f4f9fb; }
+img { max-width: 100%; }
+.gallery { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; }
+figure { margin: 0; text-align: center; }
+figure img { display: block; width: 100%; border-radius: 5px; }
+figcaption { padding: 6px; }
+input, select, textarea {
+  max-width: 100%;
+  box-sizing: border-box;
+  padding: 8px;
+  border: 1px solid #aebfc9;
+  border-radius: 4px;
+  font: inherit;
+}
+.footer { background-color: #10344e; color: #e3eff5; text-align: center; font-size: 13px; padding: 16px; margin: 0; }
+/* Make the pages fit small screens */
+@media (max-width: 600px) {
+  h1 { font-size: 23px; }
+  #menu a { padding: 6px 8px; font-size: 14px; }
+  .home-boxes, .gallery { grid-template-columns: 1fr; }
+  .welcome img { float: none; width: 100%; margin: 0 0 12px; }
+  th, td { padding: 5px; font-size: 13px; overflow-wrap: anywhere; }
+  .box { padding: 12px; }
+}
